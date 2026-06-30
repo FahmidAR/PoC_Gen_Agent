@@ -1,0 +1,19 @@
+Docker image 'fig-new-img' built successfully.
+[INFO] Container 'fig-container' is already running.
+Running PoC...
+Generating test traffic...
+[ERROR] Command failed: ./3.2.7b/fig2dev/fig2dev -L box test-poc.fig
+/bin/bash: line 1: ./3.2.7b/fig2dev/fig2dev: No such file or directory
+
+Waiting for crash detection...
+
+=== fig Output ===
+/bin/bash: line 1: ./3.2.7b/fig2dev/fig2dev: No such file or directory
+
+
+Crash Detected: False
+Cleaning up...
+Container 'fig-container' is running. Stopping it...
+Added new row: [1, '2020-21676', 'genpstrx_text', False, '3.2.7b', '#FIG 3.2\nLandscape\nCenter\nInches\nLetter\n100\nSingle\n-1\n#\n1200 2\n\n2 1 0 1 0 7 2147483647 -1 65535 0 0 0 -1 1 1 5\n1 0 1.00 45.0 0\n5 0 1.00 6 0.', 'The Proof of Concept (PoC) you provided is not properly given. Please update the code and it should be in correct format to run with fig2dev.\n']
+Updated xlsx
+Docker image 'fig-new-img' built successfully.
